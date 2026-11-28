@@ -19,7 +19,7 @@
 ## 🚀 About Me 
 
 ```yaml
-name: Alexandre DEMBELE
+name: Alex DEMBELE
 role: DevOps Engineer
 specialization: [Cloud Infrastructure, CI/CD, Kubernetes, Automation, Cybersecurity]
 current_position: DevOps Engineer @ Liongate Sarl
