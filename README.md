@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=DevOps+Engineer;Cloud+Infrastructure+Specialist;Platform+%26+Automation+Engineer" alt="Typing SVG" />
 
-**🌍 Based in Douala, Cameroon | 🎯 DevOps Engineer focused on cloud automation, scalable platforms, and secure delivery**
+** DevOps Engineer focused on cloud automation, scalable platforms, and secure delivery**
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-FF6B6B?style=for-the-badge&logo=vercel&logoColor=white)](https://alex-dembele-portofolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alexandre-dembele-b80a01225)
