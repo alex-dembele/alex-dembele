@@ -6,17 +6,17 @@
 
 **DevOps Engineer focused on cloud automation, scalable platforms, and secure delivery**
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-FF6B6B?style=for-the-badge&logo=vercel&logoColor=white)](https://alex-dembele-portofolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/_Portfolio-FF6B6B?style=for-the-badge&logo=vercel&logoColor=white)](https://alex-dembele-portofolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alexandre-dembele-b80a01225)
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/alex-dembele/badge.svg)](https://hub.xerj.org/contributors/alex-dembele)
 
-📧 **alexandredembele16@gmail.com**
+ **alexandredembele16@gmail.com**
 
 </div>
 
 ---
 
-## 🚀 About Me 
+##  About Me 
 
 ```yaml
 name: Alex DEMBELE
@@ -29,7 +29,7 @@ seeking: International opportunities
 
 **DevOps Engineer and Cloud Infrastructure Specialist** with a strong background in automating deployments, improving system reliability, and building secure cloud-native environments. I help businesses move from manual operations to scalable, resilient, and production-ready platforms.
 
-🎯 **What I do:**
+ **What I do:**
 - Build and optimize CI/CD pipelines for faster, safer software delivery
 - Automate cloud infrastructure provisioning with Terraform, Helm, and GitOps workflows
 - Deploy and manage scalable applications on Kubernetes and Docker
@@ -39,10 +39,10 @@ seeking: International opportunities
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
 <details>
-<summary><strong>🏢 DevOps Engineer @ Liongate Sarl</strong> <em>(August 2026 - Present)</em></summary>
+<summary><strong> DevOps Engineer @ Liongate Sarl</strong> <em>(August 2026 - Present)</em></summary>
 
 **Core Responsibilities:**
 - 🔄 Design, implement, and maintain CI/CD pipelines to accelerate software delivery and reduce deployment risks
